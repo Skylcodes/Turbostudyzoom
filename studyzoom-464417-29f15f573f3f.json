@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "studyzoom-464417",
+  "private_key_id": "29f15f573f3f67de00d3da3c8f27e34f4b2b795c",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDlblpjOcwY6JAK\nM36aco1b/8A5xeAZ4ihbHrrmuMEFiX/cd9H7llGAv0vHmayeSY99TZLGBnMvNDd3\naAkHELvZZ6kXd/m6M7weT5HLIB9OcpsG3S7HC4eCuWRg7H1mMRK4tkp4Uy5qlFSG\nqyM8I2lfqjlasyGGfxGFb0FefF5A6Wy9SghF8KQCucDw4nhUsSlKqc0XfKCETIyy\n88YJFu2f8b3NKfa0yqG3IqzjvMDnBa8ktj8rm8D72MgmoKslwV+H6YG20iai5AcB\nuImBqOPZIgiZPx6vsf6v069R5OpHdQSJZAaC9woebsBjiAVukvnoDqpFFR4jeMJk\nxV9ZSVKhAgMBAAECggEAUZmPIk1zLsTAPjCUbcAiUL9EkgezreEG82mZlefOFvcR\nd8tR7sZG1KC1Bhe9EksdcrZ9Zlry6q4KsDhbRZ0JAsjglg1Az54I4UrxkqopGFCg\nnK9cLMUH/FGNxv81lnwLqZCEKgmDr7pz2bXSgVgi6Th0z7J4UQquo6OvPzjCmRj/\n6Gbv1e1882Mm8k8Gr0/oUVPCtmAqkMJ3awj0PhBfNHcx838J4ultZT2rA9UR1n2V\nCQluj881UWGdnb543a1cMAGF48DxSOeH48IATXF8+CnD9PkH4XYZ0pg4EUCD7c9v\nRlUGnkwuKjsza5oEZ9qgZToyP6GjiDiDNVHZMzPWtQKBgQD7GtCIQG+au+py9LjB\nDDDvOYuJ9QdQgKHWj86Yqvxn1xqCcHcN+2S5gQsgWlFr1CJirb/YAMJuYSjiXBuO\nXUo4wHX07YvnHP1YJtKB4fgfeyyzMPUHLGmBJjXlK50yxpoFHKdLXASfk8MOX78d\nEXkvtgO46qvXAH0HgpqVjR4qFwKBgQDp5183JszzhVheCXPZuMiKzKk6bHZVqQv2\ng3BlW649Sc7vazq1TYrwH2PBoi9K4vFn6kRD2tG1y4/IoKnJ3ySBvD2zt66CGlvW\n9h2Gjx6f0d/kyrI435gwplYNnLlgbW8I+4AbKTNdJia9jInxVo35mWVqH3IEuYZz\nONUa59K0BwKBgA4PxFm88gMCPvDND4OQATWETXIeTJiPe4CecP1Ppe7StuNTFPet\nekiBF3RqWmDlcj+AZ1vbPwgbXMTAT7K7OqrO7EwY+Vqp3u4Ozn8DfneU2D34oeAS\n9p2K3D3HIXh0cq+SmTO5JXEiPywQ5IzmK5kmYjL6wUC7AEVpZOq3CldlAoGAC+VF\ndWOWxsfAT8ABUVBReqWf8aW0evTG8/mJTM5V1S4cxRZZ/QB9kWq3QxDBgPh7uII0\niJLnWWyJ2nU5TVf43lQ5extbV6iJhSwtIjvDHfOphFQ+rh/I+Khs9fJDh0DphbZs\ntHTq9NDM5ZTxKwHw5IHFo5kHzm+1A8UfKWgi0h8CgYEAj7FGvOynT4HQ+llR/AvL\n1fqfgJKkbVvYsokfIV92JIbLKhdX/EQMTyQh21ITCQSWP1NuTeMH4SPb51U1F2kB\n5kLd5mIlUCpugIt2mWoa9n2x/3Mj/aj/GLpcytSvPBHai8Jh7dqmDMe/9Oj5Lud7\n4gl9/WUpTF9tvVv3dv9hiWU=\n-----END PRIVATE KEY-----\n",
+  "client_email": "studyzoom@studyzoom-464417.iam.gserviceaccount.com",
+  "client_id": "118408502683091033312",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/studyzoom%40studyzoom-464417.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
